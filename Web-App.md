@@ -1,1 +1,1 @@
-<info on WebApp code goes here>
+info on WebApp code goes here
